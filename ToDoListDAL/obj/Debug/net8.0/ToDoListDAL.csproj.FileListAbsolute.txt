@@ -1,0 +1,14 @@
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\bin\Debug\net8.0\ToDoListDAL.deps.json
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\bin\Debug\net8.0\ToDoListDAL.runtimeconfig.json
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\bin\Debug\net8.0\ToDoListDAL.dll
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\bin\Debug\net8.0\ToDoListDAL.pdb
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\obj\Debug\net8.0\ToDoListDAL.csproj.AssemblyReference.cache
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\obj\Debug\net8.0\ToDoListDAL.GeneratedMSBuildEditorConfig.editorconfig
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\obj\Debug\net8.0\ToDoListDAL.AssemblyInfoInputs.cache
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\obj\Debug\net8.0\ToDoListDAL.AssemblyInfo.cs
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\obj\Debug\net8.0\ToDoListDAL.csproj.CoreCompileInputs.cache
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\obj\Debug\net8.0\ToDoListDAL.dll
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\obj\Debug\net8.0\refint\ToDoListDAL.dll
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\obj\Debug\net8.0\ToDoListDAL.pdb
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\obj\Debug\net8.0\ToDoListDAL.genruntimeconfig.cache
+F:\IT\projects\C#\ToDoListDAL\ToDoListDAL\obj\Debug\net8.0\ref\ToDoListDAL.dll
